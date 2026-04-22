@@ -11,6 +11,7 @@
       "supportsTablet": true
     },
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
     
     
     "android": {
@@ -19,6 +20,11 @@
 
     "plugins": ["expo-router"],
 
+=======
+    "plugins": [
+      "expo-router"
+    ],
+>>>>>>> Stashed changes
 =======
     "plugins": [
       "expo-router"

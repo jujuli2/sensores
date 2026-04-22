@@ -1,7 +1,10 @@
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 import React from 'react';
 import { StyleSheet, Text, View, } from 'react-native';
 =======
+=======
+>>>>>>> Stashed changes
 import { StyleSheet, Text, View } from 'react-native';
 >>>>>>> Stashed changes
 import useBussola from '../hooks/useMagnet';
@@ -9,6 +12,7 @@ import usePedometer from '../hooks/usePedometer';
 
 export default function App() {
   const { graus, direcao } = useBussola();
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
   const { passosFiltrados } = usePedometer();
 
@@ -18,6 +22,8 @@ export default function App() {
       <Text>Graus: {graus}°</Text>
       <Text>Direção: {direcao}{"\n"}</Text>
 =======
+=======
+>>>>>>> Stashed changes
   const { steps } = usePedometer();
 
   return (
@@ -27,6 +33,9 @@ export default function App() {
         <Text>Graus: {graus}°</Text>
         <Text>Direção: {direcao}</Text>
       </View>
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 
       <View>
